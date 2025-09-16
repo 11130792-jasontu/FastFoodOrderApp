@@ -1,0 +1,32 @@
+{
+  "name": "fastfoodorderapp-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "start": "npm install && node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0930514/fastfoodorderapp-backend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/r0930514/fastfoodorderapp-backend/issues"
+  },
+  "homepage": "https://github.com/r0930514/fastfoodorderapp-backend#readme",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "firebase-admin": "^12.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.29.4",
+    "postgres": "^3.4.3",
+    "winston": "^3.11.0"
+  }
+}

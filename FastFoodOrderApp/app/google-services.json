@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "378526772713",
+    "project_id": "myfirst0514",
+    "storage_bucket": "myfirst0514.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378526772713:android:95daa7946ab54cbb932f78",
+        "android_client_info": {
+          "package_name": "com.r0930514.fastfoodorderapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378526772713-3elp4r7m3lpmg4bvdjb6kjtca90ambrj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNXcfksjqugeOcSX3UwwTauS_NhTDEhvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378526772713-3elp4r7m3lpmg4bvdjb6kjtca90ambrj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
